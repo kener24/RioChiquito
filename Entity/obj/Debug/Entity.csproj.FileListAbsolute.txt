@@ -1,0 +1,16 @@
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\Entity.dll.config
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\Entity.dll
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\Entity.pdb
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\EntityFramework.dll
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\EntityFramework.SqlServer.dll
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\Microsoft.AspNet.Identity.Core.dll
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\System.Data.Common.dll
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\System.Data.SqlClient.dll
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\EntityFramework.xml
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\EntityFramework.SqlServer.xml
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\Microsoft.AspNet.Identity.Core.xml
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\bin\Debug\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\obj\Debug\Entity.dll
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\obj\Debug\Entity.pdb
+C:\ComputacionEnLaNube\ProyectoJunta\Entity\obj\Debug\Entity.csprojResolveAssemblyReference.cache

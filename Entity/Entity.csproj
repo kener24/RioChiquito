@@ -68,8 +68,10 @@
     <Compile Include="Administrador\eUser.cs" />
     <Compile Include="Administrador\eUserCategory.cs" />
     <Compile Include="Class1.cs" />
-    <Compile Include="eAbonado.cs" />
-    <Compile Include="eEstadoAbonado.cs" />
+    <Compile Include="Clientes\eAbonado.cs" />
+    <Compile Include="Clientes\eCategoryAbonado.cs" />
+    <Compile Include="Clientes\eEstadoAbonado.cs" />
+    <Compile Include="Clientes\Name.cs" />
     <Compile Include="ePago.cs" />
     <Compile Include="eParameter.cs" />
     <Compile Include="eTarifa.cs" />
